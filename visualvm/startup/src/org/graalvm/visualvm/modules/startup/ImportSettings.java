@@ -93,7 +93,8 @@ public class ImportSettings {
         "2.1.10",                                                               // NOI18N
         "2.2",                                                                  // NOI18N
         "2.2.1",                                                                // NOI18N
-        "2.2.2"                                                                 // NOI18N
+        "2.2.2",                                                                // NOI18N
+        "2.2.3"                                                                 // NOI18N
     };
     
     
