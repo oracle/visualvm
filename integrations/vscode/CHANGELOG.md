@@ -1,5 +1,8 @@
 # Change Log
 
+## Version 1.0.2
+* Fixed npm vulnerabilities
+
 ## Version 1.0.1
 * npm vulnerability fixed
 
